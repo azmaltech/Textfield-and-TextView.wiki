@@ -6,8 +6,8 @@
     // myTextField.frame = CGRect(x: 30, y: 30, width: 200, height: 30)
 
     myTextField.backgroundColor = UIColor.white
-   myTextField.textAlignment = .center
-  myTextField.borderStyle = UITextBorderStyle.roundedRect
+    myTextField.textAlignment = .center
+      myTextField.borderStyle = UITextBorderStyle.roundedRect
 
     //myTextField.borderStyle = UITextBorderStyle.Line
 
