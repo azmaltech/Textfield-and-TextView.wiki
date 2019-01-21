@@ -9,19 +9,19 @@
   myTextField.borderStyle = UITextBorderStyle.roundedRect
     //myTextField.borderStyle = UITextBorderStyle.Line
     myTextField.placeholder = "Enter text here"
-myTextField.font = UIFont.systemFontOfSize(15)
-myTextField.borderStyle = UITextBorderStyle.RoundedRect
-myTextField.autocorrectionType = UITextAutocorrectionType.No
-myTextField.keyboardType = UIKeyboardType.Default
-myTextField.returnKeyType = UIReturnKeyType.Done
-myTextField.clearButtonMode = UITextFieldViewMode.WhileEditing;
-// myTextField.contentVerticalAlignment = UIControlContentVerticalAlignment.Center
-myTextField.delegate = self
+    myTextField.font = UIFont.systemFontOfSize(15)
+    myTextField.borderStyle = UITextBorderStyle.RoundedRect
+    myTextField.autocorrectionType = UITextAutocorrectionType.No
+    myTextField.keyboardType = UIKeyboardType.Default
+    myTextField.returnKeyType = UIReturnKeyType.Done
+    myTextField.clearButtonMode = UITextFieldViewMode.WhileEditing;
+    // myTextField.contentVerticalAlignment = UIControlContentVerticalAlignment.Center
+    myTextField.delegate = self
 
     self.view.addSubview(myTextField)
 
 /*
-// Delegate Methods:
+    // Delegate Methods:
 
     // MARK:- ---> Textfield Delegates
     func textFieldDidBeginEditing(textField: UITextField) {
