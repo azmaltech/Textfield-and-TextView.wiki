@@ -4,10 +4,13 @@
 
      myTextField.frame = CGRect(x: 100, y: 50, width: view.frame.width - 200, height: 40)
     // myTextField.frame = CGRect(x: 30, y: 30, width: 200, height: 30)
+
     myTextField.backgroundColor = UIColor.white
    myTextField.textAlignment = .center
   myTextField.borderStyle = UITextBorderStyle.roundedRect
+
     //myTextField.borderStyle = UITextBorderStyle.Line
+
     myTextField.placeholder = "Enter text here"
     myTextField.font = UIFont.systemFontOfSize(15)
     myTextField.borderStyle = UITextBorderStyle.RoundedRect
@@ -15,7 +18,9 @@
     myTextField.keyboardType = UIKeyboardType.Default
     myTextField.returnKeyType = UIReturnKeyType.Done
     myTextField.clearButtonMode = UITextFieldViewMode.WhileEditing;
+
     // myTextField.contentVerticalAlignment = UIControlContentVerticalAlignment.Center
+
     myTextField.delegate = self
 
     self.view.addSubview(myTextField)
